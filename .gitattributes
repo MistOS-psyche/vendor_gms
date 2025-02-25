@@ -16,3 +16,9 @@
 /product/packages/privileged_apps/PrebuiltGmsCore/PrebuiltGmsCoreVic.apk filter=lfs diff=lfs merge=lfs -text
 /product/packages/privileged_apps/RecorderPrebuilt_630544637/RecorderPrebuilt_630544637.apk filter=lfs diff=lfs merge=lfs -text
 /product/packages/privileged_apps/Velvet/Velvet.apk filter=lfs diff=lfs merge=lfs -text
+/product/packages/apps/Drive/Drive.apk filter=lfs diff=lfs merge=lfs -text
+/product/packages/apps/Maps/Maps.apk filter=lfs diff=lfs merge=lfs -text
+/product/packages/apps/MeetPrebuilt/MeetPrebuilt.apk filter=lfs diff=lfs merge=lfs -text
+/product/packages/apps/arcore/arcore.apk filter=lfs diff=lfs merge=lfs -text
+/product/packages/privileged_apps/PixelLiveWallpaperPrebuilt/PixelLiveWallpaperPrebuilt.apk filter=lfs diff=lfs merge=lfs -text
+/product/packages/privileged_apps/RecorderPrebuilt/RecorderPrebuilt.apk filter=lfs diff=lfs merge=lfs -text
