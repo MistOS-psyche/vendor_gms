@@ -39,6 +39,30 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "default-permissions_pixelweather",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions_pixelweather.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions_talkback",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions_talkback.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions_wallpapereffect",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions_wallpapereffect.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "default-permissions-com.google.android.apps.pixel.agent",
     product_specific: true,
     sub_dir: "default-permissions",

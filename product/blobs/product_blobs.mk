@@ -21,6 +21,9 @@ PRODUCT_PACKAGES += \
     default-permissions_diagnostictool \
     default-permissions_maestro \
     default-permissions_pixelsupport \
+    default-permissions_pixelweather \
+    default-permissions_talkback \
+    default-permissions_wallpapereffect \
     default-permissions-com.google.android.apps.pixel.agent \
     default-permissions-safetyhub \
     default-permissions-stargate \
@@ -53,6 +56,7 @@ PRODUCT_PACKAGES += \
 
 # Sysconfig
 PRODUCT_PACKAGES += \
+    ambient_data \
     contextual_search \
     game_service \
     google_build \
@@ -73,6 +77,8 @@ PRODUCT_PACKAGES += \
     pixel_experience_2020_midyear \
     pixel_experience_2020 \
     pixel_experience_2021_midyear \
+    preinstalled_packages_pixel_experience_2017_and_newer \
+    preinstalled_packages_pixel_experience_2021_and_newer \
     preinstalled-packages-product-pixel-2017-and-newer \
     preinstalled-packages-product-pixel-2018-and-newer \
     preinstalled-packages-product-pixel-2019-and-newer \

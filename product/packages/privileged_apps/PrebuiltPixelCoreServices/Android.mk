@@ -1,5 +1,5 @@
 #
-# Copyright (C) 2024 The hentaiOS Project and its Proprietors
+# Copyright (C) 2023 Raphielscape LLC.
 #
 # Licensed under the Apache License, Version 2.0 (the License);
 # you may not use this file except in compliance with the License.
@@ -17,18 +17,14 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter flame coral redfin oriole raven panther cheetah lynx felix shiba husky akita tokay caiman komodo comet frankel blazer mustang rango, $(LINEAGE_BUILD)),)
-
 include $(CLEAR_VARS)
-LOCAL_MODULE := DeviceConnectivityServicePrebuilt_25.01.00
+LOCAL_MODULE := PrebuiltPixelCoreServices
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := DeviceConnectivityServicePrebuilt_25.01.00.apk
+LOCAL_SRC_FILES := PrebuiltPixelCoreServices.apk
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
-LOCAL_SYSTEM_EXT_MODULE := true
+LOCAL_PRODUCT_MODULE := true
 LOCAL_PRIVILEGED_MODULE := true
 LOCAL_OPTIONAL_USES_LIBRARIES := androidx.window.extensions androidx.window.sidecar
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
-
-endif

@@ -40,7 +40,6 @@ PRODUCT_PACKAGES += \
     Photos \
     PixelThemesStub \
     PixelThemesStub2022_and_newer \
-    PixelWallpapers2024 \
     PrebuiltGoogleAdservicesTvp \
     PrebuiltGoogleTelemetryTvp \
     SoundAmplifierPrebuilt \
@@ -53,8 +52,19 @@ PRODUCT_PACKAGES += \
     WallpaperEmojiPrebuilt \
     WebViewGoogle \
     WebViewGoogle-Stub \
-    arcore \
     talkback
+
+TARGET_INCLUDE_LIVE_WALLPAPERS ?= true
+ifeq ($(TARGET_INCLUDE_LIVE_WALLPAPERS),true)
+PRODUCT_PACKAGES += \
+    PixelWallpapers2024
+endif
+
+TARGET_INCLUDE_STOCK_ARCORE ?= true
+ifeq ($(TARGET_INCLUDE_STOCK_ARCORE),true)
+PRODUCT_PACKAGES += \
+    arcore
+endif
 
 # product/priv-app
 PRODUCT_PACKAGES += \
@@ -67,7 +77,6 @@ PRODUCT_PACKAGES += \
     CreativeAssistant \
     DeviceIntelligenceNetworkPrebuilt \
     DevicePersonalizationPrebuiltPixel \
-    FamilySpacePrebuilt \
     FilesPrebuilt \
     GoogleOneTimeInitializer \
     GoogleRestorePrebuilt \
@@ -77,13 +86,11 @@ PRODUCT_PACKAGES += \
     PartnerSetupPrebuilt \
     Phonesky \
     PixelAIPrebuilt \
-    PixelLiveWallpaperPrebuilt \
-    PixelSupportPrebuilt \
     PrebuiltBugle \
     PrebuiltDeskClockGoogle \
-    RecorderPrebuilt \
+    PrebuiltPixelCoreServices \
     RelationshipsPrebuilt \
-    SafetyHubSuwPrebuilt \
+    SafetyHubPrebuilt \
     ScribePrebuilt \
     SearchSelectorPrebuilt \
     SettingsIntelligenceGooglePrebuilt \
@@ -94,7 +101,18 @@ PRODUCT_PACKAGES += \
     WeatherPixelPrebuilt \
     WellbeingPrebuilt
 
-# product/priv-app
+TARGET_INCLUDE_LIVE_WALLPAPERS ?= true
+ifeq ($(TARGET_INCLUDE_LIVE_WALLPAPERS),true)
+PRODUCT_PACKAGES += \
+    PixelLiveWallpaperPrebuilt
+endif
+
+TARGET_SUPPORTS_GOOGLE_RECORDER ?= true
+ifeq ($(TARGET_SUPPORTS_GOOGLE_RECORDER),true)
+PRODUCT_PACKAGES += \
+    RecorderPrebuilt
+endif
+
 ifneq ($(filter sailfish marlin walleye taimen blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet tegu frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
     SCONE
@@ -122,7 +140,6 @@ PRODUCT_PACKAGES += \
     AvatarPickerGoogle \
     GoogleFeedback \
     GoogleServicesFramework \
-    MagicPortraitWallpapers \
     NexusLauncherRelease \
     QuickAccessWallet \
     SetupWizardPixelPrebuilt \
@@ -130,10 +147,15 @@ PRODUCT_PACKAGES += \
     TurboAdapter \
     WallpaperPickerGoogleRelease
 
-# system_ext/priv-app
 ifneq ($(filter sailfish marlin walleye taimen blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet tegu frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
-    DeviceConnectivityServicePrebuilt_25.01.00
+    DeviceConnectivityServicePrebuilt_25.03.00
+endif
+
+TARGET_INCLUDE_LIVE_WALLPAPERS ?= true
+ifeq ($(TARGET_INCLUDE_LIVE_WALLPAPERS),true)
+PRODUCT_PACKAGES += \
+    MagicPortraitWallpapers
 endif
 
 # PrebuiltGmsCore

@@ -27,9 +27,7 @@ PRODUCT_PACKAGES += \
 # Default app Permissions
 PRODUCT_PACKAGES += \
     default-permissions-com.google.android.apps.pixel.dcservice \
-    default-permissions_pixelweather \
-    default-permissions_tachyon \
-    default-permissions_wallpapereffect
+    default-permissions_tachyon
 
 # App Permissions
 PRODUCT_PACKAGES += \

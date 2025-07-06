@@ -39,6 +39,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "ambient_data",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "ambient_data.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "contextual_search",
     product_specific: true,
     sub_dir: "sysconfig",
@@ -275,6 +283,22 @@ prebuilt_etc {
     product_specific: true,
     sub_dir: "sysconfig",
     src: "pixel_experience_2025_midyear.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "preinstalled_packages_pixel_experience_2017_and_newer",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "preinstalled_packages_pixel_experience_2017_and_newer.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "preinstalled_packages_pixel_experience_2021_and_newer", 
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "preinstalled_packages_pixel_experience_2021_and_newer.xml",
     filename_from_src: true,
 }
 

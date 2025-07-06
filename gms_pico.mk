@@ -59,13 +59,14 @@ PRODUCT_PACKAGES += \
     OdadPrebuilt \
     PartnerSetupPrebuilt \
     Phonesky \
+    PrebuiltBugle \
     PrebuiltDeskClockGoogle \
+    PrebuiltPixelCoreServices \
     SettingsIntelligenceGooglePrebuilt \
     SetupWizardPrebuilt \
     TurboPrebuilt \
     WellbeingPrebuilt
 
-# product/priv-app
 ifneq ($(filter sailfish marlin walleye taimen blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet tegu frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
     SCONE

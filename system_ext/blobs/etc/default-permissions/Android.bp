@@ -23,25 +23,9 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "default-permissions_pixelweather",
-    system_ext_specific: true,
-    sub_dir: "default-permissions",
-    src: "default-permissions_pixelweather.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
     name: "default-permissions_tachyon",
     system_ext_specific: true,
     sub_dir: "default-permissions",
     src: "default-permissions_tachyon.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "default-permissions_wallpapereffect",
-    system_ext_specific: true,
-    sub_dir: "default-permissions",
-    src: "default-permissions_wallpapereffect.xml",
     filename_from_src: true,
 }
