@@ -1,6 +1,5 @@
 #
-# Copyright (C) 2018-2019 The Google Pixel3ROM Project
-# Copyright (C) 2024 The hentaiOS Project and its Proprietors
+# Copyright (C) 2025 Evolution X
 #
 # Licensed under the Apache License, Version 2.0 (the License);
 # you may not use this file except in compliance with the License.
@@ -19,9 +18,9 @@
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PixelWallpapers2024
+LOCAL_MODULE := NowPlayingPrebuilt
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := PixelWallpapers2024.apk
+LOCAL_SRC_FILES := NowPlayingPrebuilt.apk
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_PRODUCT_MODULE := true
 LOCAL_DEX_PREOPT := false

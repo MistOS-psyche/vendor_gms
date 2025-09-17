@@ -79,6 +79,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "gemini_experience",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "gemini_experience.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "google_build",
     product_specific: true,
     sub_dir: "sysconfig",
@@ -287,6 +295,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "pixel_experience_2025",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "pixel_experience_2025.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "preinstalled_packages_pixel_experience_2017_and_newer",
     product_specific: true,
     sub_dir: "sysconfig",
@@ -363,5 +379,13 @@ prebuilt_etc {
     product_specific: true,
     sub_dir: "sysconfig",
     src: "satellite_sos.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "spoon",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "spoon.xml",
     filename_from_src: true,
 }

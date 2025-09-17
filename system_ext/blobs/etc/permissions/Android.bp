@@ -39,6 +39,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "privapp-permissions-com.google.android.mosey",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "privapp-permissions-com.google.android.mosey.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "privapp-permissions-google-se",
     system_ext_specific: true,
     sub_dir: "permissions",

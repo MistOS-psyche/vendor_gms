@@ -15,6 +15,14 @@
 //
 
 prebuilt_etc {
+    name: "com.google.android.apps.pixel.subzero-pregrant",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "com.google.android.apps.pixel.subzero-pregrant.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "default-permissions_diagnostictool",
     product_specific: true,
     sub_dir: "default-permissions",
@@ -67,6 +75,14 @@ prebuilt_etc {
     product_specific: true,
     sub_dir: "default-permissions",
     src: "default-permissions-com.google.android.apps.pixel.agent.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions-com.google.android.apps.pixel.psi",
+    product_specific: true,
+    sub_dir: "default-permissions",
+    src: "default-permissions-com.google.android.apps.pixel.psi.xml",
     filename_from_src: true,
 }
 

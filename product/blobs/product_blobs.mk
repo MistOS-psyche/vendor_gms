@@ -18,6 +18,7 @@
 
 # Default Permissions
 PRODUCT_PACKAGES += \
+    com.google.android.apps.pixel.subzero-pregrant \
     default-permissions_diagnostictool \
     default-permissions_maestro \
     default-permissions_pixelsupport \
@@ -25,6 +26,7 @@ PRODUCT_PACKAGES += \
     default-permissions_talkback \
     default-permissions_wallpapereffect \
     default-permissions-com.google.android.apps.pixel.agent \
+    default-permissions-com.google.android.apps.pixel.psi \
     default-permissions-safetyhub \
     default-permissions-stargate \
     default_permissions_allowlist
@@ -36,8 +38,9 @@ PRODUCT_PACKAGES += \
     com.android.sdm.plugins.dcmo \
     com.android.sdm.plugins.diagmon \
     com.customermobile.preload.vzw \
+    com.google.android.aicore \
     com.google.android.apps.dreamliner \
-    com.google.android.apps.pixel.familyspace \
+    com.google.android.apps.pixel.subzero \
     com.google.android.apps.setupwizard.searchselector \
     com.google.android.apps.stargate \
     com.google.android.apps.stargate.support \
@@ -47,6 +50,7 @@ PRODUCT_PACKAGES += \
     com.verizon.services \
     privapp-permissions-google-p \
     privapp-permissions-google-pearl \
+    privapp-permissions-google-spoon \
     features-verizon \
     split-permissions-google
 
@@ -59,6 +63,7 @@ PRODUCT_PACKAGES += \
     ambient_data \
     contextual_search \
     game_service \
+    gemini_experience \
     google_build \
     google_fi \
     google-hiddenapi-package-whitelist \
@@ -84,7 +89,8 @@ PRODUCT_PACKAGES += \
     preinstalled-packages-product-pixel-2019-and-newer \
     preinstalled-packages-product-pixel-2022-and-newer \
     preinstalled-packages-product-pixel-2023-and-newer \
-    preinstalled-packages-product-pixel-2024-and-newer
+    preinstalled-packages-product-pixel-2024-and-newer \
+    spoon
 
 ifneq ($(filter blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet tegu, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
@@ -131,6 +137,7 @@ PRODUCT_PACKAGES += \
     pixel_experience_2023_midyear \
     pixel_experience_2024 \
     pixel_experience_2024_midyear \
+    pixel_experience_2025 \
     pixel_experience_2025_midyear \
     quick_tap
 endif

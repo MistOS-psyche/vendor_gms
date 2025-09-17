@@ -1,6 +1,5 @@
 #
-# Copyright (C) 2018-2019 The Google Pixel3ROM Project
-# Copyright (C) 2024 The hentaiOS Project and its Proprietors
+# Copyright (C) 2025 Evolution X
 #
 # Licensed under the Apache License, Version 2.0 (the License);
 # you may not use this file except in compliance with the License.
@@ -19,12 +18,12 @@
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PixelThemesStub2022_and_newer
+LOCAL_MODULE := MoseyApp
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := PixelThemesStub2022_and_newer.apk
+LOCAL_SRC_FILES := MoseyApp.apk
 LOCAL_CERTIFICATE := PRESIGNED
-LOCAL_PRODUCT_MODULE := true
-LOCAL_DEX_PREOPT := false
 LOCAL_MODULE_CLASS := APPS
+LOCAL_SYSTEM_EXT_MODULE := true
+LOCAL_PRIVILEGED_MODULE := true
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)

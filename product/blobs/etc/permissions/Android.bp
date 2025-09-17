@@ -23,6 +23,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "com.google.android.aicore",
+    product_specific: true,
+    sub_dir: "permissions",
+    src: "com.google.android.aicore.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "com.google.android.apps.stargate",
     product_specific: true,
     sub_dir: "permissions",
@@ -87,10 +95,10 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "com.google.android.apps.pixel.familyspace",
+    name: "com.google.android.apps.pixel.subzero",
     product_specific: true,
     sub_dir: "permissions",
-    src: "com.google.android.apps.pixel.familyspace.xml",
+    src: "com.google.android.apps.pixel.subzero.xml",
     filename_from_src: true,
 }
 
@@ -163,6 +171,14 @@ prebuilt_etc {
     product_specific: true,
     sub_dir: "permissions",
     src: "privapp-permissions-google-pearl.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-google-spoon",
+    product_specific: true,
+    sub_dir: "permissions",
+    src: "privapp-permissions-google-spoon.xml",
     filename_from_src: true,
 }
 

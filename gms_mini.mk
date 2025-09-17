@@ -34,8 +34,8 @@ PRODUCT_PACKAGES += \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
     MarkupGoogle \
-    PixelThemesStub \
-    PixelThemesStub2022_and_newer \
+    NowPlayingPrebuilt \
+    PixelThemesStub2025_and_newer \
     SoundPickerPrebuilt \
     TrichromeLibrary \
     TrichromeLibrary-Stub \
@@ -110,6 +110,7 @@ PRODUCT_PACKAGES += \
     AvatarPickerGoogle \
     GoogleFeedback \
     GoogleServicesFramework \
+    MoseyApp \
     NexusLauncherRelease \
     SetupWizardPixelPrebuilt \
     QuickAccessWallet \

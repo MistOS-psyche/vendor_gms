@@ -37,9 +37,9 @@ PRODUCT_PACKAGES += \
     LocationHistoryPrebuilt \
     MarkupGoogle \
     NgaResources \
+    NowPlayingPrebuilt \
     Photos \
-    PixelThemesStub \
-    PixelThemesStub2022_and_newer \
+    PixelThemesStub2025_and_newer \
     PrebuiltGoogleAdservicesTvp \
     PrebuiltGoogleTelemetryTvp \
     SoundAmplifierPrebuilt \
@@ -57,7 +57,7 @@ PRODUCT_PACKAGES += \
 TARGET_INCLUDE_LIVE_WALLPAPERS ?= true
 ifeq ($(TARGET_INCLUDE_LIVE_WALLPAPERS),true)
 PRODUCT_PACKAGES += \
-    PixelWallpapers2024
+    PixelWallpapers2025
 endif
 
 TARGET_INCLUDE_STOCK_ARCORE ?= true
@@ -78,6 +78,7 @@ PRODUCT_PACKAGES += \
     DeviceIntelligenceNetworkPrebuilt \
     DevicePersonalizationPrebuiltPixel \
     FilesPrebuilt \
+    GeminiShell \
     GoogleOneTimeInitializer \
     GoogleRestorePrebuilt \
     KidsSupervisionStub \
@@ -86,6 +87,7 @@ PRODUCT_PACKAGES += \
     PartnerSetupPrebuilt \
     Phonesky \
     PixelAIPrebuilt \
+    PixelSensePrebuilt \
     PrebuiltBugle \
     PrebuiltDeskClockGoogle \
     PrebuiltPixelCoreServices \
@@ -95,6 +97,7 @@ PRODUCT_PACKAGES += \
     SearchSelectorPrebuilt \
     SettingsIntelligenceGooglePrebuilt \
     SetupWizardPrebuilt \
+    SubzeroPrebuilt-stub-v2 \
     TurboPrebuilt \
     Velvet \
     WallpaperEffect \
@@ -140,6 +143,7 @@ PRODUCT_PACKAGES += \
     AvatarPickerGoogle \
     GoogleFeedback \
     GoogleServicesFramework \
+    MoseyApp \
     NexusLauncherRelease \
     QuickAccessWallet \
     SetupWizardPixelPrebuilt \
