@@ -77,7 +77,6 @@ PRODUCT_PACKAGES += \
     CreativeAssistant \
     DeviceIntelligenceNetworkPrebuilt \
     DevicePersonalizationPrebuiltPixel \
-    FilesPrebuilt \
     GeminiShell \
     GoogleOneTimeInitializer \
     GoogleRestorePrebuilt \

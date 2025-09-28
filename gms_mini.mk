@@ -55,7 +55,6 @@ PRODUCT_PACKAGES += \
     CreativeAssistant \
     DeviceIntelligenceNetworkPrebuilt \
     DevicePersonalizationPrebuiltPixel2020 \
-    FilesPrebuilt \
     GoogleDialer \
     GoogleOneTimeInitializer \
     GoogleRestorePrebuilt \
