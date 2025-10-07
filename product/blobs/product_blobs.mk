@@ -60,21 +60,12 @@ PRODUCT_PACKAGES += \
 
 # Sysconfig
 PRODUCT_PACKAGES += \
-    ambient_data \
-    contextual_search \
     game_service \
     gemini_experience \
-    google_build \
     google_fi \
-    google-hiddenapi-package-whitelist \
-    google-initial-package-stopped-states \
     google-install-constraints-package-allowlist \
     google-staged-installer-whitelist \
     google-system-apps-update-ownership \
-    google \
-    nexus \
-    nga \
-    pixel_2017-initial-package-stopped-states \
     pixel_experience_2017 \
     pixel_experience_2018 \
     pixel_experience_2019_midyear \
@@ -82,14 +73,6 @@ PRODUCT_PACKAGES += \
     pixel_experience_2020_midyear \
     pixel_experience_2020 \
     pixel_experience_2021_midyear \
-    preinstalled_packages_pixel_experience_2017_and_newer \
-    preinstalled_packages_pixel_experience_2021_and_newer \
-    preinstalled-packages-product-pixel-2017-and-newer \
-    preinstalled-packages-product-pixel-2018-and-newer \
-    preinstalled-packages-product-pixel-2019-and-newer \
-    preinstalled-packages-product-pixel-2022-and-newer \
-    preinstalled-packages-product-pixel-2023-and-newer \
-    preinstalled-packages-product-pixel-2024-and-newer \
     spoon
 
 ifneq ($(filter blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet tegu, $(LINEAGE_BUILD)),)

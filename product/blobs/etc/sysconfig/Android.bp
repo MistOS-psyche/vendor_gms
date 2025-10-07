@@ -39,22 +39,6 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "ambient_data",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "ambient_data.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "contextual_search",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "contextual_search.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
     name: "dreamliner",
     product_specific: true,
     sub_dir: "sysconfig",
@@ -87,34 +71,10 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "google_build",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "google_build.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
     name: "google_fi",
     product_specific: true,
     sub_dir: "sysconfig",
     src: "google_fi.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "google-hiddenapi-package-whitelist",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "google-hiddenapi-package-whitelist.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "google-initial-package-stopped-states",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "google-initial-package-stopped-states.xml",
     filename_from_src: true,
 }
 
@@ -139,38 +99,6 @@ prebuilt_etc {
     product_specific: true,
     sub_dir: "sysconfig",
     src: "google-system-apps-update-ownership.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "google",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "google.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "nexus",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "nexus.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "nga",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "nga.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "pixel_2017-initial-package-stopped-states",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "pixel_2017-initial-package-stopped-states.xml",
     filename_from_src: true,
 }
 
@@ -299,70 +227,6 @@ prebuilt_etc {
     product_specific: true,
     sub_dir: "sysconfig",
     src: "pixel_experience_2025.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "preinstalled_packages_pixel_experience_2017_and_newer",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "preinstalled_packages_pixel_experience_2017_and_newer.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "preinstalled_packages_pixel_experience_2021_and_newer", 
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "preinstalled_packages_pixel_experience_2021_and_newer.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "preinstalled-packages-product-pixel-2017-and-newer",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "preinstalled-packages-product-pixel-2017-and-newer.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "preinstalled-packages-product-pixel-2018-and-newer",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "preinstalled-packages-product-pixel-2018-and-newer.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "preinstalled-packages-product-pixel-2019-and-newer",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "preinstalled-packages-product-pixel-2019-and-newer.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "preinstalled-packages-product-pixel-2022-and-newer",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "preinstalled-packages-product-pixel-2022-and-newer.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "preinstalled-packages-product-pixel-2023-and-newer",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "preinstalled-packages-product-pixel-2023-and-newer.xml",
-    filename_from_src: true,
-}
-
-prebuilt_etc {
-    name: "preinstalled-packages-product-pixel-2024-and-newer",
-    product_specific: true,
-    sub_dir: "sysconfig",
-    src: "preinstalled-packages-product-pixel-2024-and-newer.xml",
     filename_from_src: true,
 }
 
